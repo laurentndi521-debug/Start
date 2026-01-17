@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="">
+    
+    <!-- Header -->
+    <header class="fixed bg-green-300 w-full grid grid-cols-2 p-8 z-10">
+        <div class="flex flex-rows items-center gap-x-2">
+            <img src="../assets/logos/Group 1.svg" alt="" class="h-8 w-8">
+            <p class="font-bold text-2xl">Start</p>
+        </div>
+        <nav class="hidden lg:flex justify-evenly">
+            <a class="hover:bg-green-200 px-2 py-2 rounded-lg hover:text-xl duration-400" href="../index.html">Home</a>
+            <a class="hover:bg-green-200 px-2 py-2 rounded-lg hover:text-xl duration-400" href="../pages/portfolio.html">Portfolio</a>
+            <a class="hover:bg-green-200 px-2 py-2 rounded-lg hover:text-xl duration-400" href="../pages/services.html">Services</a>
+            <a class="hover:bg-green-200 px-2 py-2 rounded-lg hover:text-xl duration-400" href="../pages/contacts.html">Contacts</a>
+        </nav>
+        <div class="flex justify-end lg:hidden">
+            <img class="menu-icon bg-white rounded-sm py-2 px-1 hover:cursor-pointer" src="../assets/images/icons8-menu-50 (1).png" alt="" aria-controls="mobile-menu" aria-expanded="false" id="menu-button">
+            <img class="hidden close-icon" src="../assets/images/facebook.png" alt="">
+        </div>
+        <!-- Hidden menu -->
+         <!-- Hidden menu -->
+        <nav class="hidden col-span-2 flex flex-col gap-y-2 items-center w-full" id="mobile-menu">
+            <a class="hover:text-lg hover:text-white hover:bg-green-200 px-2 py-2 hover:w-full hover:text-center hover:font-bold" href="../index.html">Home</a>
+            <a class="hover:text-lg hover:text-white hover:bg-green-200 px-2 py-2 hover:w-full hover:text-center hover:font-bold" href="../pages/portfolio.html">Portfolio</a>
+            <a class="hover:text-lg hover:text-white hover:bg-green-200 px-2 py-2 hover:w-full hover:text-center hover:font-bold" href="../pages/services.html">Services</a>
+            <a class="hover:text-lg hover:text-white hover:bg-green-200 px-2 py-2 hover:w-full hover:text-center hover:font-bold" href="../pages/contacts.html">Contacts</a>
+        </nav>
+    </header>
+
+
+    <!-- Main -->
+    <main class="relative top-35 flex flex-col items-center space-y-4">
+        <div class="flex flex-col justify-center items-center px-6 mb-4">
+            <p class="tracking-widest font-bold text-3xl text-green-400">WORKS</p>
+            <p class="font-bold text-lg">Portfolio</p>
+            <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="grid grid-cols-1 px-6 gap-4 lg:grid-cols-2 lg:ml-6">
+            <img src="../assets/illustrations/landing page.svg" alt="landing page">
+            <img src="../assets/images/web.png" alt="landing page">
+            <img src="../assets/illustrations/rocket.svg" alt="landing page">
+            <img src="../assets/illustrations/shopping.svg" alt="landing page">
+            <img src="../assets/illustrations/geometric.svg" alt="landing page">
+            <img src="../assets/illustrations/trick.svg" alt="landing page">
+            <img src="../assets/illustrations/halloween.svg" alt="landing page">
+            <img src="../assets/images/virtual.png" alt="landing page">
+        </div>
+        <button class="px-4 py-2 bg-black text-white rounded-sm font-bold border-1 hover:tracking-widest hover:bg-white hover:text-black hover:cursor-pointer ">Learn More</button>
+    </main>
+
+
+    <!-- footer -->
+    <footer class="relative top-35 bg-green-300 flex flex-col gap-y-4 p-6 mt-2 lg:grid grid-cols-2 justify-between">
+        <div class="flex justify-center gap-x-6 lg:justify-start">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/facebook.png" alt="facebook">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/insta.png" alt="insta">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/twitter.png" alt="twitter">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/pinterest.png" alt="pinterest">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/tik tok.png" alt="tik tok">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/whatsapp.png" alt="whatsapp">
+            <img class="lg:h-4 hover:animation-spin cursor-pointer" src="../assets/images/youtube.png" alt="youtube">
+        </div>
+        <div class="flex justify-end">
+            <p class="text-white text-lg">@Start, Dec 2025. All Rights Reserved</p>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+     <script src="../script/script.js"></script>
+
+
+
+    
+
+</body>
+</html>
